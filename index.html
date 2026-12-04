@@ -2,55 +2,63 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Iso Yawi | Electrical Engineer &amp; Telecommunications Leader</title>
-<meta name="description" content="Iso Yawi is an Electrical Engineer and telecommunications manager from Papua New Guinea with 12+ years of experience in radio networks, power systems and infrastructure operations.">
+<meta name="description" content="Iso Yawi is an award-winning writer, Electrical Engineer and telecommunications manager from Papua New Guinea with 12+ years of experience in radio networks, power systems and infrastructure operations.">
 <meta property="og:title" content="Iso Yawi | Electrical Engineer &amp; Telecommunications Leader">
-<meta property="og:description" content="12+ years building and operating telecommunications infrastructure in Papua New Guinea.">
-<meta name="theme-color" content="#0b1f3a">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230b1f3a'/%3E%3Ctext x='50' y='66' font-size='44' font-family='Georgia' text-anchor='middle' fill='%23c9a45c'%3EIY%3C/text%3E%3C/svg%3E">
+<meta property="og:description" content="12+ years building and operating telecommunications infrastructure in Papua New Guinea. Crocodile Prize 2017 short story winner.">
+<meta name="theme-color" content="#0a1a2f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230b1f3a'/%3E%3Ctext x='50' y='66' font-size='44' font-family='Georgia' text-anchor='middle' fill='%239db9d9'%3EIY%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#0b1f3a;--navy2:#13294b;--gold:#b8893b;--gold-l:#c9a45c;--bg:#fff;--soft:#f4f6f9;--text:#1c2733;--muted:#5b6674;--line:#dfe4ea;--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:Inter,-apple-system,"Segoe UI",Arial,sans-serif}
+:root{--navy:#0a1a2f;--navy2:#112540;--gold:#2f6397;--gold-l:#9db9d9;--bg:#fff;--soft:#f4f6f9;--text:#1c2733;--muted:#5b6674;--line:#dfe4ea;--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:Inter,-apple-system,"Segoe UI",Arial,sans-serif}
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
+img{max-width:100%}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .wrap{width:90%;max-width:1120px;margin:0 auto}
 h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.2;color:var(--navy)}
-#bar{position:fixed;top:0;left:0;height:2px;width:0;background:var(--gold);z-index:300}
 
 /* header */
-header{position:fixed;top:0;left:0;right:0;z-index:200;transition:background .3s,box-shadow .3s}
-header.solid{background:rgba(255,255,255,.96);backdrop-filter:blur(8px);box-shadow:0 1px 0 var(--line)}
+header{position:fixed;top:0;left:0;right:0;z-index:200;transition:box-shadow .3s}
+header::before{content:"";position:absolute;inset:0;z-index:-1;background:transparent;transition:background .3s}
+header.solid{box-shadow:0 1px 0 var(--line)}
+header.solid::before{background:rgba(255,255,255,.93);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
 nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .logo{font-family:var(--serif);font-weight:600;font-size:21px;text-decoration:none;color:#fff;letter-spacing:.3px;transition:color .3s}
 header.solid .logo{color:var(--navy)}
 .links{display:flex;gap:26px;align-items:center}
-.links a{font-size:14px;text-decoration:none;color:rgba(255,255,255,.82);padding:4px 0;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.links a{font-size:14px;text-decoration:none;color:rgba(255,255,255,.85);padding:4px 0;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
 header.solid .links a{color:var(--muted)}
 .links a:hover,.links a.on{color:#fff;border-color:var(--gold-l)}
 header.solid .links a:hover,header.solid .links a.on{color:var(--navy);border-color:var(--gold)}
 .links .cta{border:1px solid var(--gold-l);color:#fff;padding:8px 18px;border-radius:2px}
 header.solid .links .cta{border-color:var(--navy);color:var(--navy)}
 .links .cta:hover{background:var(--gold);border-color:var(--gold);color:#fff!important}
-.burger{display:none;background:none;border:0;font-size:28px;line-height:1;cursor:pointer;color:#fff}
-header.solid .burger{color:var(--navy)}
+.burger{display:none;width:44px;height:44px;background:none;border:0;cursor:pointer;position:relative;margin-right:-10px}
+.burger span,.burger span::before,.burger span::after{display:block;position:absolute;left:11px;width:22px;height:2px;background:#fff;transition:transform .25s,background .25s,top .25s}
+.burger span{top:21px}.burger span::before{content:"";top:-7px;left:0}.burger span::after{content:"";top:7px;left:0}
+header.solid .burger span,header.solid .burger span::before,header.solid .burger span::after{background:var(--navy)}
+.burger.x span{background:transparent!important}
+.burger.x span::before{top:0;transform:rotate(45deg)}.burger.x span::after{top:0;transform:rotate(-45deg)}
 
 /* hero */
-.hero{background:var(--navy);color:#fff;padding:168px 0 110px;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 45%,rgba(201,164,92,.07)),repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 1px,transparent 1px 96px);pointer-events:none}
+.hero{background:var(--navy);color:#fff;padding:160px 0 110px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 45%,rgba(157,185,217,.08));pointer-events:none}
 .hero .wrap{position:relative;display:grid;grid-template-columns:1.5fr .7fr;gap:80px;align-items:center}
 .eyebrow{display:block;color:var(--gold-l);font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;margin-bottom:22px}
-.hero h1{color:#fff;font-size:clamp(38px,5.4vw,66px);font-weight:400;letter-spacing:-.8px;margin-bottom:24px}
-.hero p{max-width:600px;color:#c3cbd8;font-size:18px;line-height:1.8;margin-bottom:34px}
+.hero h1{color:#fff;font-size:clamp(34px,5.4vw,64px);font-weight:400;letter-spacing:-.8px;margin-bottom:24px}
+.hero p{max-width:600px;color:#c3cbd8;font-size:18px;line-height:1.8;margin-bottom:28px}
+.award{display:inline-flex;align-items:center;gap:12px;border:1px solid rgba(157,185,217,.5);padding:10px 16px;margin-bottom:34px;font-size:13.5px;color:#dbe6f3;line-height:1.4}
+.award i{width:22px;height:1px;background:var(--gold-l);flex:none}
 .btns{display:flex;gap:14px;flex-wrap:wrap}
-.btn{display:inline-block;text-decoration:none;font-size:14px;font-weight:500;padding:14px 28px;border-radius:2px;border:1px solid var(--gold);transition:background .2s,color .2s,border-color .2s;cursor:pointer;font-family:var(--sans);background:none}
+.btn{display:inline-block;text-align:center;text-decoration:none;font-size:14px;font-weight:500;padding:14px 28px;border-radius:2px;border:1px solid var(--gold);transition:background .2s,color .2s,border-color .2s;cursor:pointer;font-family:var(--sans);background:none}
 .btn.fill{background:var(--gold);color:#fff}
-.btn.fill:hover{background:#9f7430;border-color:#9f7430}
+.btn.fill:hover{background:#244f7c;border-color:#244f7c}
 .btn.line{color:#fff;border-color:rgba(255,255,255,.45)}
 .btn.line:hover{border-color:#fff;background:rgba(255,255,255,.08)}
 .btn.dark{color:var(--navy);border-color:var(--navy)}
@@ -60,19 +68,11 @@ header.solid .burger{color:var(--navy)}
 .portrait img{width:100%;height:100%;object-fit:cover}
 .portrait span{font-family:var(--serif);font-size:84px;color:var(--gold-l)}
 
-/* facts strip */
-.strip{background:var(--navy2);color:#fff}
-.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
-.fact{padding:30px 24px;border-left:1px solid rgba(255,255,255,.12)}
-.fact:first-child{border-left:0;padding-left:0}
-.fact b{display:block;font-family:var(--serif);font-weight:400;font-size:38px;color:var(--gold-l);line-height:1.1}
-.fact span{font-size:13px;color:#b3bdcc}
-
 /* sections */
 section{padding:96px 0}
 .soft{background:var(--soft)}
 .label{display:block;color:var(--gold);font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
-.title{font-size:clamp(30px,4vw,42px);font-weight:400;letter-spacing:-.4px;margin-bottom:18px}
+.title{font-size:clamp(28px,4vw,42px);font-weight:400;letter-spacing:-.4px;margin-bottom:18px}
 .intro{max-width:680px;color:var(--muted);font-size:17px;margin-bottom:48px}
 .rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
 .rv.in{opacity:1;transform:none}
@@ -93,8 +93,8 @@ html:not(.js) .rv{opacity:1;transform:none}
 .job::before{content:"";position:absolute;left:-6px;top:8px;width:11px;height:11px;background:var(--bg);border:2px solid var(--gold);border-radius:50%}
 .soft .job::before{background:var(--soft)}
 .job .d{font-size:13px;color:var(--gold);font-weight:600;letter-spacing:.06em}
-.job h3{font-size:22px;font-weight:600;margin:4px 0 2px}
-.job h4{font-size:15px;font-weight:400;color:var(--muted);margin-bottom:10px}
+.job h3{font-size:22px;margin:4px 0 2px}
+.job h4{font-size:15px;font-weight:400;color:var(--muted);margin-bottom:10px;font-family:var(--sans)}
 .job p{max-width:720px;color:#434e5c;font-size:15.5px}
 
 /* capabilities */
@@ -111,73 +111,107 @@ html:not(.js) .rv{opacity:1;transform:none}
 .tag{font-size:12px;font-weight:600;color:var(--gold);letter-spacing:.1em;text-transform:uppercase}
 .card h3{font-size:22px;margin:10px 0 12px}
 .card p{font-size:15px;color:var(--muted)}
-.card .more{margin-top:auto;padding-top:18px;font-size:14px;font-weight:600;color:var(--navy);text-decoration:none;border-bottom:1px solid var(--gold);align-self:flex-start;padding-bottom:2px;margin-top:18px}
 .soon{margin-top:18px;font-size:13px;color:var(--muted);font-style:italic}
-.quote{margin-top:48px;max-width:820px;border-left:3px solid var(--gold);padding-left:28px;font-family:var(--serif);font-size:clamp(20px,2.4vw,26px);line-height:1.5;color:var(--navy)}
+.quote{margin-top:48px;max-width:820px;border-left:3px solid var(--gold);padding-left:28px;font-family:var(--serif);font-size:clamp(19px,2.4vw,26px);line-height:1.5;color:var(--navy)}
+
+/* featured award */
+.feature{display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center;background:var(--navy);color:#fff;padding:40px 44px;margin-bottom:28px;position:relative;overflow:hidden}
+.feature::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border:1px solid rgba(157,185,217,.25);border-radius:50%}
+.feature::before{content:"";position:absolute;right:-20px;top:-20px;width:140px;height:140px;border:1px solid rgba(157,185,217,.25);border-radius:50%}
+.yr{font-family:var(--serif);font-size:64px;line-height:1;color:var(--gold-l);font-weight:400;position:relative;z-index:1}
+.feature .tag{color:var(--gold-l)}
+.feature h3{color:#fff;font-size:26px;margin:8px 0 8px;font-weight:400}
+.feature p{color:#c3cbd8;font-size:15.5px;max-width:560px;position:relative;z-index:1}
+.feature div{position:relative;z-index:1}
 
 /* youtube */
 .yt{background:var(--navy);color:#fff;padding:80px 0}
 .yt .wrap{display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap}
-.yt h2{color:#fff;font-weight:400;font-size:clamp(28px,3.6vw,40px);margin-bottom:12px}
+.yt h2{color:#fff;font-weight:400;font-size:clamp(26px,3.6vw,40px);margin-bottom:12px}
 .yt p{max-width:560px;color:#c3cbd8;font-size:17px}
 .yt .label{color:var(--gold-l)}
 
-/* education */
-.edu{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-bottom:24px}
+/* education / cv / contact */
+.edu{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:36px}
 .cv{text-align:center;max-width:760px;margin:0 auto}
 .cv .intro{margin:0 auto 28px}
-
-/* contact */
 .contact{background:var(--navy);color:#fff}
 .contact .title{color:#fff}
 .contact .intro{color:#c3cbd8}
 .contact .label{color:var(--gold-l)}
 .links2{display:flex;gap:14px;flex-wrap:wrap}
-#toast{position:fixed;bottom:28px;left:50%;transform:translate(-50%,90px);background:var(--navy);color:#fff;font-size:14px;padding:12px 22px;border-radius:2px;border-bottom:2px solid var(--gold-l);z-index:400;transition:transform .3s}
-#toast.show{transform:translate(-50%,0)}
 footer{background:#08162b;color:#8f9bae;padding:26px 0;font-size:13px;text-align:center}
-#top{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border:1px solid var(--line);background:#fff;color:var(--navy);font-size:18px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s;z-index:150;border-radius:2px}
+#top{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border:1px solid var(--line);background:#fff;color:var(--navy);font-size:18px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s;z-index:150;border-radius:2px}
 #top.show{opacity:1;pointer-events:auto}
 
+/* tablet + mobile */
 @media(max-width:960px){
-.links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:4px;background:#fff;padding:16px 6% 24px;box-shadow:0 8px 20px rgba(0,0,0,.08)}
+nav{height:64px}
+.links{display:none;position:fixed;top:72px;left:14px;right:14px;max-height:calc(100vh - 90px);flex-direction:column;align-items:stretch;gap:0;background:rgba(14,32,58,.55);-webkit-backdrop-filter:blur(26px) saturate(170%);backdrop-filter:blur(26px) saturate(170%);border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:6px 22px 22px;overflow-y:auto;box-shadow:0 24px 60px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.18)}
 .links.open{display:flex}
-.links a,header.solid .links a{color:var(--text);font-size:16px;padding:9px 0}
-.links .cta{padding:9px 18px;margin-top:6px;border-color:var(--navy)}
+.links a,header.solid .links a{color:#fff;font-size:18px;font-family:var(--serif);padding:14px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.links a.on,header.solid .links a.on{color:var(--gold-l);border-color:rgba(255,255,255,.14)}
+.links .cta,header.solid .links .cta{margin-top:20px;text-align:center;font-family:var(--sans);font-size:16px;padding:14px;border-radius:10px;background:var(--gold);border-color:var(--gold);color:#fff}
 .burger{display:block}
-.hero .wrap,.about{grid-template-columns:1fr;gap:44px}
-.hero{padding:130px 0 80px}
-.portrait{max-width:250px;margin:0}
-.strip .wrap{grid-template-columns:repeat(2,1fr)}
-.fact:nth-child(3){border-left:0;padding-left:0}
+header.open{box-shadow:none}
+header.open::before{background:rgba(10,26,47,.5);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+header.open .logo{color:#fff}
+header.open .burger span::before,header.open .burger span::after{background:#fff}
+.hero{padding:112px 0 72px}
+.hero .wrap,.about{grid-template-columns:1fr;gap:40px}
+.portrait{order:-1;max-width:200px;aspect-ratio:1;border-radius:50%;border:2px solid var(--gold-l);margin:0}
+.portrait::after{display:none}
 .caps{grid-template-columns:repeat(2,1fr)}
+.feature{grid-template-columns:1fr;gap:14px;padding:32px 28px}
+.yr{font-size:48px}
 }
 @media(max-width:620px){
-section{padding:68px 0}
+.wrap{width:calc(100% - 40px)}
+section{padding:60px 0}
+.eyebrow{font-size:11px;letter-spacing:.1em;margin-bottom:16px;line-height:1.6}
+.hero h1{font-size:30px;letter-spacing:-.4px;line-height:1.22;margin-bottom:18px}
+.hero p{font-size:16px;margin-bottom:22px}
+.award{font-size:13px;padding:10px 14px;margin-bottom:26px;align-items:flex-start}
+.award i{margin-top:10px;width:14px}
+.btns{flex-direction:column;gap:12px}
+.btns .btn,.links2 .btn,.yt .btn{display:block;width:100%;padding:15px}
+.intro{font-size:16px;margin-bottom:34px}
+.about p{font-size:16px}
 .caps,.grid,.edu{grid-template-columns:1fr}
-.fact b{font-size:32px}
+.cap{padding:24px 22px}
+.card{padding:24px 22px}
+.card h3{font-size:20px}
+.job{padding:0 0 32px 26px}
+.job h3{font-size:19px}
+.job p{font-size:15px}
+.feature{padding:28px 22px}
+.feature h3{font-size:22px}
+.quote{padding-left:18px;margin-top:36px}
+.yt{padding:60px 0}
+.yt .wrap{flex-direction:column;align-items:stretch;gap:26px}
+.cv .intro{margin-bottom:24px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div id="bar"></div>
 
 <header id="hd"><div class="wrap"><nav aria-label="Main">
 <a class="logo" href="#home">Iso Yawi</a>
-<button class="burger" id="bg" aria-label="Menu" aria-expanded="false">&#9776;</button>
+<button class="burger" id="bg" aria-label="Open menu" aria-expanded="false" aria-controls="lk"><span></span></button>
 <div class="links" id="lk">
 <a href="#about">About</a><a href="#experience">Experience</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#writing">Writing</a><a href="#youtube">YouTube</a>
 <a class="cta" href="#contact">Contact</a>
 </div></nav></div></header>
 
 <main>
-<section class="hero" id="home" style="padding-bottom:110px">
+<section class="hero" id="home">
 <div class="wrap">
 <div>
 <span class="eyebrow">Electrical Engineer &nbsp;|&nbsp; Telecommunications &nbsp;|&nbsp; Writer</span>
 <h1>Building the telecommunications infrastructure that connects Papua New Guinea.</h1>
 <p>I'm Iso Yawi, an Electrical Engineer with 12+ years in Telecommunications radio networks, power systems and field operations, now leading radio base station and electrical infrastructure at Vodafone PNG.</p>
+<div class="award"><i></i><span>Winner, Short Story &middot; Crocodile Prize Writing Competition, 2017</span></div>
 <div class="btns">
 <a class="btn fill" href="#experience">View experience</a>
 <a class="btn line" href="Iso Yawi Updated CV.pdf" download>Download CV</a>
@@ -186,13 +220,6 @@ section{padding:68px 0}
 </div>
 </section>
 
-<div class="strip"><div class="wrap">
-<div class="fact"><b data-n="12" data-s="+">12+</b><span>Years in telecommunications</span></div>
-<div class="fact"><b>Vodafone PNG</b><span>Current organisation</span></div>
-<div class="fact"><b>B.Eng (Hons)</b><span>PNG University of Technology</span></div>
-<div class="fact"><b>Lae, PNG</b><span>Morobe Province</span></div>
-</div></div>
-
 <section id="about"><div class="wrap">
 <span class="label rv">About</span>
 <h2 class="title rv">Engineer, leader and writer.</h2>
@@ -200,13 +227,13 @@ section{padding:68px 0}
 <div class="rv">
 <p>I am an Electrical Engineer specialising in Communications Engineering. My career began as a radio base station technician and has grown through team leadership into management of telecommunications infrastructure across Papua New Guinea.</p>
 <p>At Vodafone PNG in Lae, I manage radio base station and electrical infrastructure: network availability, site power systems, technical teams and contractor coordination.</p>
-<p>Beyond engineering, I write about telecommunications, leadership, business and national development, and I build software tools and share ideas on YouTube. My long-term goal is senior executive leadership in the telecommunications industry.</p>
+<p>Beyond engineering, I am an award-winning writer, having won the short story category of the Crocodile Prize writing competition in 2017. I write about telecommunications, leadership, business and national development, build software tools and share ideas on YouTube. My long-term goal is senior executive leadership in the telecommunications industry.</p>
 </div>
 <div class="side rv">
 <div><strong>Profession</strong><span>Electrical &amp; Communications Engineering</span></div>
 <div><strong>Focus areas</strong><span>Radio networks, power systems, infrastructure operations</span></div>
-<div><strong>Interests</strong><span>Renewable energy, writing, business &amp; leadership</span></div>
-<div><strong>Career vision</strong><span>International telecommunications executive leadership</span></div>
+<div><strong>Recognition</strong><span>Crocodile Prize 2017, Short Story winner</span></div>
+<div><strong>Career vision</strong><span>Executive leadership in telecommunications</span></div>
 </div></div>
 </div></section>
 
@@ -250,8 +277,14 @@ section{padding:68px 0}
 
 <section id="writing"><div class="wrap">
 <span class="label rv">Writing</span>
-<h2 class="title rv">Perspectives and publications.</h2>
+<h2 class="title rv">Award-winning perspectives and publications.</h2>
 <p class="intro rv">I write to share knowledge and document experience. Articles and essays will be published here.</p>
+
+<div class="feature rv">
+<span class="yr">2017</span>
+<div><span class="tag">Award</span><h3>Crocodile Prize Writing Competition</h3><p>Winner of the Short Story category, recognising creative writing from Papua New Guinea.</p></div>
+</div>
+
 <div class="grid">
 <div class="card rv"><span class="tag">Engineering &amp; technology</span><h3>Telecommunications Infrastructure</h3><p>Network reliability, power systems and emerging technologies.</p><span class="soon">Forthcoming</span></div>
 <div class="card rv"><span class="tag">Leadership &amp; management</span><h3>Strategy and Professional Growth</h3><p>Engineering management, decision-making and building effective teams.</p><span class="soon">Forthcoming</span></div>
@@ -264,7 +297,7 @@ section{padding:68px 0}
 <section class="yt" id="youtube"><div class="wrap">
 <div class="rv">
 <span class="label">YouTube</span>
-<h2>Follow My Youtube Channel.</h2>
+<h2>Follow My YouTube Channel.</h2>
 <p>Ideas, learning and perspectives beyond this page. Subscribe to the @iso.yawiofficial channel on YouTube.</p>
 </div>
 <a class="btn fill rv" href="https://www.youtube.com/@iso.yawiofficial" target="_blank" rel="noopener">Visit YouTube channel</a>
@@ -273,11 +306,11 @@ section{padding:68px 0}
 <section class="soft" id="education"><div class="wrap">
 <span class="label rv">Education &amp; development</span>
 <h2 class="title rv">Qualifications and leadership development.</h2>
-<div class="edu" style="margin-top:36px">
+<div class="edu">
 <div class="card rv"><span class="tag">2026</span><h3>Bachelor of Engineering (Honours)</h3><p>Electrical Engineering, Communications Major<br>Papua New Guinea University of Technology<br>Program completed 31 October 2026 · Graduation April 2027</p></div>
 <div class="card rv"><span class="tag">2014</span><h3>Technician Diploma</h3><p>Telecommunications Systems<br>City &amp; Guilds of London</p></div>
 <div class="card rv"><span class="tag">Ongoing</span><h3>Executive Leadership Development</h3><p>LinkedIn Learning in strategic leadership, decision-making, communication, change management and organisational performance.</p></div>
-<div class="card rv"><span class="tag">Direction</span><h3>Executive Career Path</h3><p>Developing technical, commercial and financial capability for execttive leadership roles in telecommunications and technology.</p></div>
+<div class="card rv"><span class="tag">Direction</span><h3>Executive Career Path</h3><p>Developing technical, commercial and financial capability for executive leadership roles in telecommunications and technology.</p></div>
 </div></div></section>
 
 <section><div class="wrap cv rv">
@@ -292,51 +325,41 @@ section{padding:68px 0}
 <h2 class="title rv">Let's connect.</h2>
 <p class="intro rv">I welcome professional connections, engineering discussions, research collaboration, writing opportunities and technology partnerships.</p>
 <div class="links2 rv">
-
-<a href="mailto:isoyawi7@gmail.com" class="btn fill">
-    Email Me
-</a>
-<a class="btn line" id="li" href="https://www.linkedin.com/in/iso-yawi-9173b5190/" target="_blank" rel="noopener" hidden>LinkedIn</a>
+<a href="mailto:isoyawi7@gmail.com" class="btn fill">Email Me</a>
+<a class="btn line" href="https://www.linkedin.com/in/iso-yawi-9173b5190/" target="_blank" rel="noopener">LinkedIn</a>
 <a class="btn line" href="https://www.youtube.com/@iso.yawiofficial" target="_blank" rel="noopener">YouTube</a>
- 
-
 </div></div></section>
 </main>
 
-<footer><div class="wrap">&copy; <span id="yr"></span> Iso Yawi. Engineering | Writing | Leadership.</div></footer>
+<footer><div class="wrap">&copy; <span id="yr2"></span> Iso Yawi. Engineering | Writing | Leadership.</div></footer>
 <button id="top" aria-label="Back to top">&uarr;</button>
-<div id="toast" role="status">Email address copied</div>
 
 <script>
-/* ---- EDIT BEFORE PUBLISHING (leave "" to hide) ---- */
-var PROFILE={email:"",linkedin:""};
-
 (function(){
 document.documentElement.classList.add("js");
 var $=function(s){return document.querySelector(s)};
-var reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+$("#yr2").textContent=new Date().getFullYear();
 
-if(PROFILE.email.trim()){var em=$("#em");em.hidden=false;em.onclick=function(){
- (navigator.clipboard?navigator.clipboard.writeText(PROFILE.email.trim()):Promise.reject()).then(function(){var t=$("#toast");t.classList.add("show");setTimeout(function(){t.classList.remove("show")},2000)}).catch(function(){location.href="mailto:"+PROFILE.email.trim()})}}
-if(PROFILE.linkedin.trim()){var li=$("#li");li.href=PROFILE.linkedin.trim();li.hidden=false}
-$("#yr").textContent=new Date().getFullYear();
-
+/* photo fallback */
 var img=$("#pf img");function ini(){$("#pf").innerHTML="<span aria-hidden='true'>IY</span>"}
 img.addEventListener("error",ini);if(img.complete&&!img.naturalWidth)ini();
 
-var hd=$("#hd"),bar=$("#bar"),top=$("#top");
-function sc(){var y=scrollY,m=document.documentElement.scrollHeight-innerHeight;bar.style.width=(m>0?y/m*100:0)+"%";hd.classList.toggle("solid",y>40);top.classList.toggle("show",y>700)}
+/* header state + back-to-top */
+var hd=$("#hd"),top=$("#top"),bg=$("#bg"),lk=$("#lk");
+function sc(){hd.classList.toggle("solid",scrollY>40||lk.classList.contains("open"));top.classList.toggle("show",scrollY>700)}
 addEventListener("scroll",sc,{passive:true});sc();
 top.onclick=function(){scrollTo({top:0})};
 
-var bg=$("#bg"),lk=$("#lk");
-function menu(o){lk.classList.toggle("open",o);bg.setAttribute("aria-expanded",o);bg.innerHTML=o?"&times;":"&#9776;";hd.classList.toggle("solid",o||scrollY>40)}
+/* mobile menu */
+function menu(o){lk.classList.toggle("open",o);hd.classList.toggle("open",o);bg.classList.toggle("x",o);bg.setAttribute("aria-expanded",o);bg.setAttribute("aria-label",o?"Close menu":"Open menu");document.body.style.overflow=o?"hidden":"";sc()}
 bg.onclick=function(){menu(!lk.classList.contains("open"))};
 lk.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){menu(false)})});
 addEventListener("keydown",function(e){if(e.key==="Escape")menu(false)});
+addEventListener("resize",function(){if(innerWidth>960)menu(false)});
 
+/* reveal + active link */
 if("IntersectionObserver" in window){
- var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1});
  document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
  var links=lk.querySelectorAll("a:not(.cta)"),so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id)})})},{rootMargin:"-45% 0px -50% 0px"});
  document.querySelectorAll("main section[id]").forEach(function(s){so.observe(s)});
