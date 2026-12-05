@@ -63,7 +63,8 @@ header.solid .burger span,header.solid .burger span::before,header.solid .burger
 
 .hero{background:var(--navy);color:#fff;padding:160px 0 110px;position:relative;overflow:hidden}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 45%,rgba(157,185,217,.08))}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1.5fr .7fr;gap:80px;align-items:center}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.5fr .7fr;gap: 30px 80px;align-items:center}
+.top-scripture {grid-column:1 / -1;}
 .eyebrow{display:block;color:var(--gold-l);font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;margin-bottom:22px}
 .hero h1{color:#fff;font-size:clamp(34px,5.4vw,64px);font-weight:400;margin-bottom:24px}
 .hero p{max-width:600px;color:#c3cbd8;font-size:18px;line-height:1.8;margin-bottom:28px}
@@ -182,6 +183,23 @@ section{padding:60px 0}
 html{scroll-behavior:auto}
 .rv{opacity:1;transform:none}
 }
+
+ .top-scripture {
+    text-align: center;
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.top-scripture span {
+    display: block;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 5px;
+}
 </style>
 </head>
 
@@ -209,6 +227,11 @@ html{scroll-behavior:auto}
 
 <section class="hero" id="home">
 <div class="wrap">
+
+ <div class="top-scripture">
+    "I can do all things through Christ who strengthens me."
+    <span>Philippians 4:13</span>
+</div>
 <div>
 <span class="eyebrow">Electrical Engineer | Telecommunications | Writer</span>
 <h1>Building the telecommunications infrastructure that connects Papua New Guinea.</h1>
@@ -241,7 +264,11 @@ html{scroll-behavior:auto}
 <div><strong>Profession</strong><span>Electrical &amp; Communications Engineering</span></div>
 <div><strong>Focus areas</strong><span>Radio networks, power systems, infrastructure operations</span></div>
 <div><strong>Recognition</strong><span>Crocodile Prize 2017, Short Story Winner; Delegate Presenter, 8th PNG Research Science and Technology Conference (September 22nd to 25th 2026) at University of Goroka.</span></div>
-<div><strong>Publication</strong><span>God, My Country and Me – Short Story Collection</span></div>
+<div><strong>Publication</strong><span>God, My Country and Me – Short Story Collection</span>
+<p style="margin-top:18px">
+<a href="https://www.amazon.com.au/God-My-Country-Me-Collection/dp/1071009486" target="_blank" rel="noopener noreferrer">God, My Country and Me - Amazon</a>
+</p>
+</div></div>
 <div><strong>Career vision</strong><span>Executive leadership in telecommunications</span></div>
 </div>
 </div>
@@ -375,13 +402,13 @@ html{scroll-behavior:auto}
 <div>
 <span class="tag">Conference presentation</span>
 <h3>8th PNG Research, Science and Technology Conference</h3>
-<p>Delegate Presenter for 8th Sciene, Research and Technology Conference (22nd to 25th September 2026) at the University of Goroka (UOG), presenting the research project titled <em>Design of Surge Protection Device for Telecommunications BTS Application.</em></p>
+<p>Delegate Presenter for 8th Research, Science and Technology (RST) Conference (22nd to 25th September 2026) at the University of Goroka (UOG), presenting the research project titled <em>Design of Surge Protection Device for Telecommunications BTS Application.</em></p>
 </div>
 </div>
 
 <div class="grid">
 
-<div class="card rv">
+<div class="feature rv">
 <span class="tag">Published book</span>
 <h3>God, My Country and Me</h3>
 <p>Published short story collection, reflecting creative writing and perspectives on country and society.</p>
@@ -389,6 +416,7 @@ html{scroll-behavior:auto}
 <a href="https://www.amazon.com.au/God-My-Country-Me-Collection/dp/1071009486" target="_blank" rel="noopener noreferrer">View book on Amazon</a>
 </p>
 </div>
+ </div>
 
 <div class="card rv">
 <span class="tag">Engineering &amp; technology</span>
